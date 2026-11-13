@@ -13,9 +13,9 @@ export function Header(){
             <div className="header-categories">
                 <ul className="header-categories-list">
                     <li className="menu-item">
-                        <a href="/" className="nav-link">
+                        <Link to="/ISS-Soluciones-Landing/" className="nav-link">
                             Inicio
-                        </a>
+                        </Link>
                     </li>
                     <li className="menu-item has-dropdown">
                         <Link to="/ISS-Soluciones-Landing/Servicios" className="nav-link">
