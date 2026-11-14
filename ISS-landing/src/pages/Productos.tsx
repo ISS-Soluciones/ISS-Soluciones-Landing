@@ -1,0 +1,51 @@
+import { Footer } from "../componentes/Footer";
+import { Header } from "../componentes/Header";
+import "../estilos/Productos.css";
+import productosFrutas from "../assets/productosFrutas.png";
+import productosHacking from "../assets/productosHacking.png";
+
+export function Productos() {
+    return (
+        <>
+            <Header />
+            <main className="main-content">
+                <div className="title-section">
+                    <h3>
+                        <span className="nuestros">Nuestros<br /></span>
+                        <span className="productos">Productos</span>
+                    </h3>
+                    <p>Échale un vistazo a algunos de los proyectos realizados por nuestro equipo.</p>
+                </div>
+
+                <section className="productos-section">
+                    {/* Producto 1 */}
+                    <a href="https://www.jallpaquilco.pe/" target="_blank" rel="noopener noreferrer" className="producto-card">
+                        <div className="producto-image-container">
+                            <img src={productosFrutas} alt="Plataforma de Frutas" className="producto-image" />
+                        </div>
+                        <div className="producto-info">
+                            <h4 className="producto-title">Plataforma Showcase de Inventario</h4>
+                            <p className="producto-description">
+                                Sistema web comercial desarrollado para la empresa Jallp'a Quilco, optimizado con React, Vite y Supabase para la gestión y distribución de productos locales.
+                            </p>
+                        </div>
+                    </a>
+
+                    {/* Producto 2 */}
+                    <a href="https://tu-enlace-producto-2.com" target="_blank" rel="noopener noreferrer" className="producto-card">
+                        <div className="producto-image-container">
+                            <img src={productosHacking} alt="Producto Hacking" className="producto-image" />
+                        </div>
+                        <div className="producto-info">
+                            <h4 className="producto-title">Módulo de Ciberseguridad</h4>
+                            <p className="producto-description">
+                                Herramienta de evaluación preventiva de vulnerabilidades y análisis de detección de amenazas activas.
+                            </p>
+                        </div>
+                    </a>
+                </section>
+            </main>
+            <Footer />
+        </>
+    );
+}

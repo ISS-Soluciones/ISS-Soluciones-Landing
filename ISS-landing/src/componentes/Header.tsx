@@ -17,6 +17,11 @@ export function Header(){
                             Inicio
                         </Link>
                     </li>
+                    <li className="menu-item">
+                        <Link to="/ISS-Soluciones-Landing/Productos" className="nav-link">
+                            Productos
+                        </Link>
+                    </li>
                     <li className="menu-item has-dropdown">
                         <Link to="/ISS-Soluciones-Landing/Servicios" className="nav-link">
                             Servicios

@@ -1,0 +1,134 @@
+body {
+    width: 100%;
+    height: 100%;
+    background-color: #f8f9fa; /* Fondo general sutil acorde al estilo */
+    margin: 0;
+}
+
+.main-content {
+    min-height: 80vh;
+    padding-bottom: 4rem;
+}
+
+.title-section {
+    text-align: center;
+    margin: 3.5rem 0;
+    margin-bottom: 2rem;
+}
+
+.title-section h3 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: 0;
+}
+
+/* Estilo del h3 parte 1 */
+.nuestros {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 2.2rem;
+    font-weight: 600;
+    color: #333;
+    line-height: 1.2;
+}
+
+/* Estilo del h3 parte 2 */
+.productos {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 3rem;
+    font-weight: bold;
+    color: #333;
+    line-height: 1.2;
+    letter-spacing: 5px;
+}
+
+.title-section p {
+    font-size: clamp(1rem, 1.2vw, 1.15rem);
+    max-width: 100%;
+    margin: 1.5rem auto 0 auto;
+    line-height: 1.5;
+    color: #3f3f3f;
+    text-align: center;
+}
+
+/* Sección de la grilla de productos (2 columnas) */
+.productos-section {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2.5rem;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+}
+
+/* Tarjeta individual con efecto hover y bordes redondeados */
+.producto-card {
+    background: #ffffff;
+    border-radius: 20px;
+    padding: 1.8rem;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    text-decoration: none;
+    color: inherit;
+    display: flex;
+    flex-direction: column;
+    transition: all 0.3s ease-in-out;
+    cursor: pointer;
+    border: 1px solid rgba(0, 0, 0, 0.04);
+}
+
+/* Efecto de expansión y elevación al hacer hover (como lo solicitaste) */
+.producto-card:hover {
+    transform: translateY(-8px) scale(1.02);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+}
+
+.producto-image-container {
+    width: 100%;
+    overflow: hidden;
+    border-radius: 12px;
+    margin-bottom: 1.2rem;
+    background-color: #f1f3f5;
+}
+
+.producto-image {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+/* Pequeño zoom interno en la imagen al hacer hover en la tarjeta */
+.producto-card:hover .producto-image {
+    transform: scale(1.05);
+}
+
+.producto-info {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.producto-title {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 1.35rem;
+    font-weight: 600;
+    color: #2d3748;
+    margin: 0;
+}
+
+.producto-description {
+    font-size: 0.95rem;
+    line-height: 1.5;
+    color: #4a5568;
+    margin: 0;
+}
+
+/* Responsive para pantallas móviles: cambia a 1 columna */
+@media (max-width: 768px) {
+    .productos-section {
+        grid-template-columns: 1fr;
+        padding: 0 1rem;
+    }
+}
