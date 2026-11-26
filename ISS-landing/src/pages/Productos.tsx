@@ -1,5 +1,6 @@
 import { Footer } from "../componentes/Footer";
 import { Header } from "../componentes/Header";
+import { Link } from "react-router-dom";
 import "../estilos/Productos.css";
 import productosFrutas from "../assets/productosFrutas.png";
 import productosHacking from "../assets/productosHacking.png";
@@ -32,17 +33,17 @@ export function Productos() {
                     </a>
 
                     {/* Producto 2 */}
-                    <a href="https://tu-enlace-producto-2.com" target="_blank" rel="noopener noreferrer" className="producto-card">
+                    <Link to="/ISS-Soluciones-Landing/NetThreat-Vision" className="producto-card">
                         <div className="producto-image-container">
                             <img src={productosHacking} alt="Producto Hacking" className="producto-image" />
                         </div>
                         <div className="producto-info">
-                            <h4 className="producto-title">Módulo de Ciberseguridad</h4>
+                            <h4 className="producto-title">NetThreat Vision</h4>
                             <p className="producto-description">
                                 Herramienta de evaluación preventiva de vulnerabilidades y análisis de detección de amenazas activas.
                             </p>
                         </div>
-                    </a>
+                    </Link>
                 </section>
             </main>
             <Footer />
