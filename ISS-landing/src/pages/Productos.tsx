@@ -44,7 +44,7 @@ export function Productos() {
                                 Herramienta de evaluación preventiva de vulnerabilidades y análisis de detección de amenazas activas.
                             </p>
                         </div>
-                    </a>
+                    </Link>
 
                     {/* Producto 3 */}
                     <a href="https://lirav-esan.github.io/map-front/#/login" target="_blank" rel="noopener noreferrer" className="producto-card">
