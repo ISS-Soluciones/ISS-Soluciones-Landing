@@ -4,6 +4,7 @@ import { Link } from "react-router-dom";
 import "../estilos/Productos.css";
 import productosFrutas from "../assets/productosFrutas.png";
 import productosHacking from "../assets/productosHacking.png";
+import productosGameMap from "../assets/productosGameMap.png";
 
 export function Productos() {
     return (
@@ -43,7 +44,20 @@ export function Productos() {
                                 Herramienta de evaluación preventiva de vulnerabilidades y análisis de detección de amenazas activas.
                             </p>
                         </div>
-                    </Link>
+                    </a>
+
+                    {/* Producto 3 */}
+                    <a href="https://lirav-esan.github.io/map-front/#/login" target="_blank" rel="noopener noreferrer" className="producto-card">
+                        <div className="producto-image-container">
+                            <img src={productosGameMap} alt="Game Map" className="producto-image" />
+                        </div>
+                        <div className="producto-info">
+                            <h4 className="producto-title">Plataforma de Mapas Interactivos</h4>
+                            <p className="producto-description">
+                                Plataforma web de mapas interactivos desarrollada en la Universidad ESAN, diseñada para apoyar la exploración y el grinding de tus juegos favoritos.
+                            </p>
+                        </div>
+                    </a>
                 </section>
             </main>
             <Footer />
